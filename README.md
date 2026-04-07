@@ -15,15 +15,14 @@ My primary stack includes **React**, **Next.js**, **Node.js**, **TypeScript**, *
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### Tech Stack & Tools
 - **Frontend:** React, Next.js, TypeScript, Tailwind CSS, Styled Components.
 - **Backend:** Node.js, TypeScript, REST APIs.
 - **Ecosystem:** AEM (Headless Architecture), CMS-Driven UI.
 - **Workflow:** Git, Jira, Agile/Scrum.
 
-### 🚀 Key Projects
+### Key Projects
 - **[Project Nexus](https://github.com/AdrianoPno/project-nexus):** A Headless CMS Engine built with Next.js 14, implementing the Registry Pattern for dynamic component orchestration.
 
 ---
-
-📍 Based in Santo André - SP, Brazil.
+Based in Santo André - SP, Brazil.

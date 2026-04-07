@@ -1,22 +1,23 @@
-# Olá, eu sou o Adriano Dias 👋
+# Hello there 👋
 
-Analista de Sistemas na **Compass.Uol**, focado em transformar problemas complexos em soluções escaláveis através de código limpo e arquiteturas modernas. Atualmente, mergulhado no ecossistema de Telecom (projetos como Vivo/AEM).
+Hi, I'm Adriano Dias, a Software Analyst at **Compass.Uol** with a focus on building scalable and high-performance web applications. Currently, I'm specializing in Full Stack development within the Telecom ecosystem (projects like Vivo/AEM).
 
-## 🚀 O que estou construindo
-- **Nexus CMS Engine:** Uma arquitetura Headless que simula o ecossistema AEM, focada em componentes dinâmicos e performance.
-- **Microserviços & APIs:** Especialista em lógica de negócio resiliente e integrações de alta disponibilidade.
+My primary stack includes **React**, **Next.js**, **Node.js**, **TypeScript**, **JavaScript**, **Tailwind CSS**, and **Git**. I also have experience with **Scrum** and **Agile methodologies**. Check out my projects to see my work!
 
-## 🛠️ Tech Stack
-| Categoria | Tecnologias |
-| :--- | :--- |
-| **Frontend** | React, Next.js, TypeScript, Tailwind CSS |
-| **Backend** | Node.js, TypeScript, APIs RESTful |
-| **Tools** | Git, Jira, Scrum, Agile Methodologies |
+---
 
-## 📊 Estatísticas
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=AdrianoPno&show_icons=true&theme=dracula&count_private=true)
-![Top Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=AdrianoPno&layout=compact&theme=dracula)
+### 🛠️ Tech Stack & Tools
+- **Frontend:** React, Next.js, TypeScript, Tailwind CSS, Styled Components.
+- **Backend:** Node.js, TypeScript, REST APIs.
+- **Ecosystem:** AEM (Headless Architecture), CMS-Driven UI.
+- **Workflow:** Git, Jira, Agile/Scrum.
 
-## 📫 Vamos conversar?
-- **LinkedIn:** [linkedin.com/in/seu-perfil](https://linkedin.com/in/seu-perfil)
-- **Localização:** Santo André - SP 📍
+### 🚀 Key Projects
+- **[Project Nexus](https://github.com/AdrianoPno/project-nexus):** A Headless CMS Engine built with Next.js 14, implementing the Registry Pattern for dynamic component orchestration.
+
+---
+
+### 📫 Connect with me:
+- **LinkedIn:** [linkedin.com/in/adriano-dias](https://www.linkedin.com/in/adriano-dias-073633231/)
+- **Email:** [dias.adriano.alves@gmail.com](mailto:dias.adriano.alves@gmail.com)
+- **Location:** Santo André - SP, Brazil 📍
